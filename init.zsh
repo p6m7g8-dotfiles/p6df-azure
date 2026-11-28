@@ -64,9 +64,8 @@ p6df::modules::azure::home::symlinks() {
 p6df::modules::azure::external::brews() {
 
   p6df::core::homebrew::cli::brew::install azure-cli
-  p6df::core::homebrew::cli::brew::install --cask azure-data-studio
   p6df::core::homebrew::cli::brew::install --cask microsoft-azure-storage-explorer
-  p6df::core::homebrew::cli::brew::install --cask powershell
+  p6df::core::homebrew::cli::brew::install powershell
 
   p6_return_void
 }
